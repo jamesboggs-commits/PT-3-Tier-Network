@@ -85,4 +85,4 @@ I would have used Cisco StackWise in a real-world implementation to simplify man
 
 ### 2. Juvenile offices wall mounts
 Another failing of Cisco Packet Tracer is that it does not allow the option for a single port wall mount. \
-For this project, we will pretend that all of the wall mounts in the Juvenile Office space are single port. This is only because I think one mostly empty patch panel looks better than two mostly empty patch panels.
+For this project, we will pretend that all of the wall mounts in the Juvenile Office space are single port. This is only to reduce the amount of mostly empty patch panels. In the real world I would likely convene with the stakeholders to discuss expansion in the future and whether to have two patch panels to leave some open ports, but this is my project where I am the only stakeholder. I like the look of a full patch panel.
