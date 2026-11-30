@@ -9,7 +9,7 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 * **Architecture:** Three-tier (Edge, Core, Distribution/Access)
 * **Routing Protocols:** OSPF, VRRP, BGP
 * **Segmentation:** 15+ Departmental VLANs with VLSM subnetting
-* **Services:** Centralized DHCP , DNS, AAA/RADIUS Authentication, Web Server
+* **Services:** Centralized DHCP , DNS, RADIUS, Web Server
 * **Security & Control:** Port security, Native VLAN isolation, Passive interfaces, SSH management, SNMP, LLDP, MAC address filtering
 
 ---
@@ -20,7 +20,7 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 ### Device Roles
 * **`Edge-Router/2, Edge-Firewall/2`:** Handles WAN handoff to both ISPs, NAT, and outer firewall boundary.
 * **`L3Sw-Core`, `L3Sw-Core2`:** Act as the backbone, facilitating North-South traffic and server connections.
-* **`Sw/2-Basement`, `Sw/2-Floor1`, `Sw/2-Floor2`, `Sw/2-Floor3`:** Access switches providing connectivity for workstations, IoT, and WAP.
+* **`Sw-Basement`, `Sw-Floor1`, `Sw-Floor2`, `Sw-Floor3`:** Access switches providing connectivity for workstations, IoT, and WAP.
 * **`CyberObserver`:**
 * **`NOC workstation`:**
 
