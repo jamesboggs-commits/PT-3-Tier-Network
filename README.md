@@ -82,3 +82,7 @@ When designing this section of the topology, I acted under the assumption that t
 The devices in this office are split between two access switches. If one switch goes down, half the phones and computers stay up. \
 I would have used Cisco StackWise in a real-world implementation to simplify management, but Cisco Packet Tracer does not support this feature. \
 (Note: I could have totally done this for every floor, but this is a county courthouse. It doesn't get implemented due to budget constraints after getting the fully redundant network backbone approved.)
+
+### 2. Floor 2 wall mounts
+Another failing of Cisco Packet Tracer is that it does not allow the option for a single port wall mount. \
+For this project, we will pretend that all of the wall mounts in the Juvenile Office space are single port. This is only because I think one mostly empty patch panel looks better than two mostly empty patch panels.
