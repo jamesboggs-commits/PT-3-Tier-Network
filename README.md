@@ -89,8 +89,8 @@ For this project, we will pretend that all of the wall mounts in the Juvenile Of
 
 ### 3. Naming convention
 It might look a little jank in the way that I've named my devices, but here's a small explanation \
-A = Assessor
-Col = Collector
-CoC = County Clerk
-CiC = Circuit Clerk
-J = Juvenile
+A = Assessor \
+Col = Collector \
+CoC = County Clerk \
+CiC = Circuit Clerk \
+J = Juvenile \
