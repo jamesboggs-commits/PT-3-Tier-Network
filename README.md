@@ -77,5 +77,8 @@ interface Port-channel 1
 
 ## 💭 Final thoughts & Considerations
 
-### 1. Access switch redundancy
-When looking at the topology, using a single access switch can take out an entire floor, and can also run short on ports for every wall mount. I originally wanted to use Cisco StackWise so two switches would act as one logical switch while splitting endpoints across both physical units to limit the failure domain. Because Packet Tracer doesn't support StackWise, I used separate access switches with redundant uplinks/STP instead.
+### 1. Office of Emergency Management access switch redundancy
+When designing this section of the topology, I acted under the assumption that this office conducts emergency operations and that it needs to be connected to the outside world at all times. 
+The devices in this office are split between two access switches. If one switch goes down, half the phones and computers stay up.
+I would have used Cisco StackWise in a real-world implementation to simplify management, but Cisco Packet Tracer does not support this feature.
+
