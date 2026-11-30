@@ -79,6 +79,6 @@ interface Port-channel 1
 
 ### 1. Office of Emergency Management access switch redundancy
 When designing this section of the topology, I acted under the assumption that this office conducts emergency operations and that it needs to be connected to the outside world at all times. 
-The devices in this office are split between two access switches. If one switch goes down, half the phones and computers stay up. \ 
-I would have used Cisco StackWise in a real-world implementation to simplify management, but Cisco Packet Tracer does not support this feature. \ 
+The devices in this office are split between two access switches. If one switch goes down, half the phones and computers stay up. \
+I would have used Cisco StackWise in a real-world implementation to simplify management, but Cisco Packet Tracer does not support this feature. \
 (Note: I could have totally done this for every floor, but this is a county courthouse. It doesn't get implemented due to budget constraints after getting the fully redundant network backbone approved.)
