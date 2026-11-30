@@ -93,4 +93,6 @@ A = Assessor \
 Col = Collector \
 CoC = County Clerk \
 CiC = Circuit Clerk \
+Cor = Coroner \
+Jan = Janitor \
 J = Juvenile
