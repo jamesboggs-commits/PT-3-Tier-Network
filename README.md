@@ -83,9 +83,10 @@ The devices in this office are split between two access switches. If one switch 
 I would have used Cisco StackWise in a real-world implementation to simplify management, but Cisco Packet Tracer does not support this feature. \
 (Note: I could have totally done this for every floor, but this is a county courthouse. It doesn't get implemented due to budget constraints after getting the fully redundant network backbone approved.)
 
-### 2. Juvenile offices wall mounts
+### 2. Patch panels and wall mounts
 Another failing of Cisco Packet Tracer is that it does not allow the option for a single port wall mount. \
-For this project, we will pretend that all of the wall mounts in the Juvenile Office space are single port. This is only to reduce the amount of mostly empty patch panels. In the real world I would likely convene with the stakeholders to discuss expansion in the future and whether to have two patch panels to leave some open ports, but this is my project where I am the only stakeholder. I like the look of a full patch panel.
+For this project, we will pretend that all of the wall mounts in the Juvenile Office space are single port. This is only to reduce the amount of mostly empty patch panels. In the real world I would likely convene with the stakeholders to discuss expansion in the future and whether to have two patch panels to leave some open ports, but this is my project where I am the only stakeholder. I like the look of a full patch panel. \
+(Note: The patch panels in floor 1's closet are what it would look like if every wall mount got its own proper patch termination.)
 
 ### 3. Naming convention
 It might look a little jank in the way that I've named my devices, but here's a small explanation \
