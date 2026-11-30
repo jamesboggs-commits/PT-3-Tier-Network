@@ -7,7 +7,7 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 
 ### Key Features & Technologies
 * **Architecture:** Three-tier (Edge, Core, Distribution/Access)
-* **Routing Protocols:** OSPF, VRRP, BGP
+* **Routing Protocols:** OSPF, HSRP, BGP
 * **Segmentation:** 15+ Departmental VLANs with VLSM subnetting
 * **Services:** Centralized DHCP , DNS, RADIUS, Web Server
 * **Security & Control:** Port security, Native VLAN isolation, Passive interfaces, SSH management, SNMP, LLDP, MAC address filtering
