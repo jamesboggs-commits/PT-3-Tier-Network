@@ -48,29 +48,20 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 | **98** | Voice VLAN (VoIP)     | 10.10.98.0 | 255.255.255.0   | /24 | 254 | 10.10.98.1 - 10.10.98.254 | 10.10.98.1 |
 | **99** | Management VLAN       | 10.10.99.0 | 255.255.255.224 | /27 | 30 | 10.10.99.1 - 10.10.99.30 | 10.10.99.1 |
 
-## 🛠️ Configuration & Implementation Highlights
+## 🛠️ Configuration & Implementation
 
-### 1. Feature
+### 1. Physical Placement
 description
 ```ciscolike
 command
 command
 command
 ```
-### 3. Security Implementation
-* **Port Security:** Enabled on access ports across floor switches to restrict MAC address learning and prevent unauthorized device attachments.
-* **Management Access:** Telnet is disabled globally in favor of encrypted SSH access over the Management VLAN (`VLAN 99`).
-* **Guest Isolation:** Access Control Lists (ACLs) are deployed at the edge to ensure the **Guest Wi-Fi (VLAN 60)** has internet access only, completely blocking lateral movement into county department subnets and the Server Farm.
-
-### 4. Link Aggregation (EtherChannel)
-Port channels are configured between the core switches using LACP to provide redundancy and aggregate bandwidth.
+### 2. Naming & Security Implementation
 ```ciscolike
-interface range GigabitEthernet0/1 - 2
- channel-group 1 mode active
-!
-interface Port-channel 1
- switchport mode trunk
- description Core_Uplink_Aggregation
+command
+command
+command
 ```
 
 ## 💭 Thoughts & Considerations
