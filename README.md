@@ -44,7 +44,6 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 | **43** | Prosecuting Attorney  | 10.10.43.0 | 255.255.255.224 | /27 | 30 | 10.10.43.1 - 10.10.43.30 | 10.10.43.1 |
 | **50** | Servers               | 10.10.50.0 | 255.255.255.224 | /27 | 30 | 10.10.50.1 - 10.10.50.30 | 10.10.50.1 |
 | **60** | Guest Wi-Fi           | 192.168.0.0 | 255.255.254.0  | /23 | 510 | 192.168.0.1 - 192.168.1.254 | 192.168.0.1 |
-| **70** | IoT                   | 10.10.70.0 | 255.255.255.0   | /24 | 255 | 10.10.70.1 - 10.10.70.254 | 10.10.70.1 |
 | **97** | Printers              | 10.10.97.0 | 255.255.255.224 | /27 | 30 | 10.10.97.1 - 10.10.97.30 | 10.10.97.1 |
 | **98** | Voice VLAN (VoIP)     | 10.10.98.0 | 255.255.255.0   | /24 | 254 | 10.10.98.1 - 10.10.98.254 | 10.10.98.1 |
 | **99** | Management VLAN       | 10.10.99.0 | 255.255.255.224 | /27 | 30 | 10.10.99.1 - 10.10.99.30 | 10.10.99.1 |
@@ -74,18 +73,17 @@ interface Port-channel 1
  description Core_Uplink_Aggregation
 ```
 
-## 💭 Final thoughts & Considerations
+## 💭 Thoughts & Considerations
 
 ### 1. Office of Emergency Management access switch redundancy
 When designing this section of the topology, I acted under the assumption that this office conducts emergency operations and that it needs to be connected to the outside world at all times. 
 The devices in this office are split between two access switches. If one switch goes down, half the phones and computers stay up. \
 I would have used Cisco StackWise in a real-world implementation to simplify management, but Cisco Packet Tracer does not support this feature. \
-(Note: I could have totally done this for every floor, but this is a county courthouse. It doesn't get implemented due to budget constraints after getting the fully redundant network backbone approved.)
+(Note: I could have totally done this for every floor, but this is a county courthouse. It doesn't get implemented due to budget constraints LOL.)
 
 ### 2. Patch panels and wall mounts
 Another failing of Cisco Packet Tracer is that it does not allow the option for a single port wall mount. \
-For this project, we will pretend that all of the wall mounts in the Juvenile Office space are single port. This is only to reduce the amount of mostly empty patch panels. In the real world I would likely convene with the stakeholders to discuss expansion in the future and whether to have two patch panels to leave some open ports, but this is my project where I am the only stakeholder. I like the look of a full patch panel. \
-(Note: The patch panels in floor 1's closet are what it would look like if every wall mount got its own proper patch termination.)
+For this project, we will pretend that all of the wall mounts in the Juvenile Office space are single port. This is only to reduce the amount of mostly empty patch panels.
 
 ### 3. Naming convention
 It might look a little jank in the way that I've named my devices, but here's a small explanation \
@@ -96,3 +94,6 @@ CiC = Circuit Clerk \
 Cor = Coroner \
 Jan = Janitor \
 J = Juvenile
+
+### 4. IoT
+I wanted to have an IoT VLAN specifically for things like cameras, keycards, smart thermostats, and auto-locking doors, which would be super cool, but there is none of that in packet tracer. Maybe I'll do that in another project. 
