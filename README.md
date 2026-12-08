@@ -84,7 +84,12 @@ CoC = County Clerk \
 CiC = Circuit Clerk \
 Cor = Coroner \
 Jan = Janitor \
-J = Juvenile
+J = Juvenile \
+Ju = Judge \
+Sec = Secretary
 
 ### 4. IoT
 I wanted to have an IoT VLAN specifically for things like cameras, keycards, smart thermostats, and auto-locking doors, which would be super cool, but there is none of that in packet tracer. Maybe I'll do that in another project. 
+
+### 5. Criminal Justice Information Systems (CJIS) Compliance Note
+This Packet Tracer lab models logical network segmentation (VLANs, Layer 3 routing, ACLs, port security, basic SSH/management controls, and syslog/SNMP paths) for the third-floor court environment, but it does not constitute CJIS compliance. Real-world CJIS security requires validated cryptography (such as FIPS 140-3 / AES-256), MFA and identity governance, centralized audit logging and retention, endpoint protections, physical/media security, and formal CJIS Systems Agency (CSA) authorization and auditing. :P
