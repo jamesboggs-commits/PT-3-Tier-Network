@@ -67,14 +67,14 @@ command
 ## 💭 Thoughts & Considerations
 
 ### 1. Office of Emergency Management access switch redundancy
-When designing this section of the topology, I acted under the assumption that this office conducts emergency operations and that it needs to be connected to the outside world at all times. 
+When designing this section of the topology, I assumed that this office conducts emergency operations and that it needs to be connected to the outside world at all times. 
 The devices in this office are split between two access switches. If one switch goes down, half the phones and computers stay up. \
-I would have used Cisco StackWise in a real-world implementation to simplify management, but Cisco Packet Tracer does not support this feature. \
+I might have used Cisco StackWise in a real-world implementation to simplify management, but Cisco Packet Tracer does not support this feature. \
 (Note: I could have totally done this for every floor, but this is a county courthouse. It doesn't get implemented due to budget constraints LOL.)
 
 ### 2. Patch panels and wall mounts
 Another failing of Cisco Packet Tracer is that it does not allow the option for a single port wall mount. \
-For this project, we will pretend that all of the wall mounts in the Juvenile Office space are single port. This is only to reduce the amount of mostly empty patch panels.
+For this project, we will pretend that all of the wall mounts in the Juvenile and Prosecuting Attorney office spaces are single port. I make this decision because these are spaces where only one person will be working with no future expansion, and a patch panel with few empty patches just looks cleaner. 
 
 ### 3. Naming convention
 It might look a little jank in the way that I've named my devices, but here's a small explanation \
