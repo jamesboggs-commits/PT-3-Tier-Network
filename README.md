@@ -20,7 +20,7 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 ### Device Roles
 * **`Edge-Router/2, Edge-Firewall/2`:** Handles WAN handoff to both ISPs, NAT, and outer firewall boundary.
 * **`L3Sw-Core`, `L3Sw-Core2`:** Act as the backbone, facilitating North-South traffic and server connections.
-* **`Sw/2-Basement`, `Sw-Floor1`, `Sw-Floor2`, `Sw-Floor3`:** Access switches providing connectivity for workstations, IoT, and WAP.
+* **`Sw/2-Basement`, `Sw-Floor1`, `Sw-Floor2`, `Sw/2-Floor3`:** Access switches providing connectivity for workstations, IoT, and WAP.
 * **`CyberObserver`:**
 * **`NOC workstation`:**
 
@@ -86,7 +86,8 @@ Cor = Coroner \
 Jan = Janitor \
 J = Juvenile \
 Ju = Judge \
-Sec = Secretary
+Sec = Judge Secretary \
+PA = Prosecuting Attorney
 
 ### 4. IoT
 I wanted to have an IoT VLAN specifically for things like cameras, keycards, smart thermostats, and auto-locking doors, which would be super cool, but there is none of that in packet tracer. Maybe I'll do that in another project. 
