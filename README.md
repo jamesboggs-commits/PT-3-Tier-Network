@@ -66,7 +66,7 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 
 ### Summarization, FHRP & WAN Notes
 
-> **Addressing & Design Notes:** Departmental VLANs mirror their VLAN IDs in the third octet (`10.10.x.x`) for readability, trading off clean OSPF and WAN route summarization across noncontiguous gaps (10, 20 through 24, 30 and 31, 40 through 43, 50, and 97 through 99). Point to point transit links and loopbacks are isolated in `10.255.0.0/16` across the redundant firewall, router, and distribution switch pairs, including primary and diagonal failover `/30` links, so routing adjacencies stay out of user broadcast domains, while `VLAN 60` (`192.168.0.0/23`) remains segregated for guest and attorney Wi Fi. Where `.1` gateways terminate on the distribution pair, treat them as VRRP or HSRP virtual IPs, and watch `VLAN 50` (`/27`) headroom if you add server roles or high availability pairs.
+> **Addressing & Design Notes:** Departmental VLANs mirror their VLAN IDs in the third octet (`10.10.x.x`) for readability, trading off clean OSPF and WAN route summarization across noncontiguous gaps (10, 20-24, 30-31, 40-43, 50, and 97-99). Point to point transit links and loopbacks are isolated in `10.255.0.0/16` across the redundant firewall, router, and distribution switch pairs, including primary and diagonal failover `/30` links, so routing adjacencies stay out of user broadcast domains, while `VLAN 60` (`192.168.0.0/23`) remains segregated for guest and attorney Wi Fi.
 
 ## 🛠️ Configuration & Implementation
 
