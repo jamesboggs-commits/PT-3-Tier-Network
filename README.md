@@ -57,8 +57,8 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 | **Edge-Firewall1 to Edge-Router1** | 10.255.0.0 | 255.255.255.252 | /30 | `.1` (FW1), `.2` (R1) | Primary perimeter-to-router transit |
 | **Edge-Firewall2 to Edge-Router2** | 10.255.0.4 | 255.255.255.252 | /30 | `.5` (FW2), `.6` (R2) | Secondary perimeter-to-router transit |
 | **Failover Firewall/Router** | 10.255.0.8 | 255.255.255.252 | /30 | `.9` (FW1), `.10` (R2) | Diagonal failover path (pair `.12/30` for FW2-to-R1) |
-| **Edge-Router1 to L3Sw-Dist1** | 10.255.0.16 | 255.255.255.252 | /30 | `.17` (R1), `.18` (3560-A) | Point-to-point routed link (no SVI/VLAN stretch) |
-| **Edge-Router2 to L3Sw-Dist2** | 10.255.0.20 | 255.255.255.252 | /30 | `.21` (R2), `.22` (3560-B) | Point-to-point routed link (no SVI/VLAN stretch) |
+| **Edge-Router1 to L3Sw-Dist1** | 10.255.0.16 | 255.255.255.252 | /30 | `.17` (R1), `.18` (3560-A) | Point-to-point routed link |
+| **Edge-Router2 to L3Sw-Dist2** | 10.255.0.20 | 255.255.255.252 | /30 | `.21` (R2), `.22` (3560-B) | Point-to-point routed link |
 | **Failover Router/Distribution switch** | 10.255.0.24 | 255.255.255.252 | /30 | `.25` (R1), `.26` (3560-B) | Diagonal failover path (pair `.28/30` for R2-to-3560-A) |
 | **Infrastructure Loopbacks** | 10.255.1.0 | 255.255.255.0 | /24 | `.1`–`.6` (`/32` per node) | OSPF router IDs and management/SNMP source anchors |
 
