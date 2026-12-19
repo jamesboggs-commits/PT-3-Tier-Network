@@ -64,6 +64,10 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 | **Failover Edge-Router2 to L3Sw-Dist1** | 10.255.0.28 | 255.255.255.252 | /30 | `.29` (R2), `.30` (Dist1) | Diagonal failover path |
 | **Infrastructure Loopbacks** | 10.255.1.0 | 255.255.255.0 | /24 | `.1`–`.6` (`/32` per node) | OSPF router IDs and management/SNMP source anchors |
 
+### Summarization, FHRP & WAN Notes
+
+> **Addressing & Design Notes:** Departmental VLANs mirror their VLAN IDs in the third octet (`10.10.x.x`) for readability, trading off clean OSPF/WAN route summarization across non-contiguous gaps (`10`, `20–24`, `30–31`, `40–43`, `50`, `97–99`). Point-to-point transit links and loopbacks are isolated in `10.255.0.0/16` across the dual `Edge-Firewall1/2` (`ISA-3000`), `Edge-Router1/2` (`2911`), and `L3Sw-Dist1/2` (`3560-24PS`) pairs—including primary and diagonal failover `/30` links—so routing adjacencies stay out of user broadcast domains, while `VLAN 60` (`192.168.0.0/23`) remains segregated for guest/attorney Wi-Fi. Where `.1` gateways terminate on `L3Sw-Dist1/2`, treat them as VRRP/HSRP VIPs, and watch `VLAN 50` (`/27`) headroom if you add server roles or HA pairs.
+
 ## 🛠️ Configuration & Implementation
 
 ### 1. Physical Placement
