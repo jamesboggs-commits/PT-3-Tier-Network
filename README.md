@@ -50,6 +50,20 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 | **98** | Voice VLAN (VoIP)     | 10.10.98.0 | 255.255.255.0   | /24 | 254 | 10.10.98.1 - 10.10.98.254 | 10.10.98.1 |
 | **99** | Management VLAN       | 10.10.99.0 | 255.255.255.224 | /27 | 30 | 10.10.99.1 - 10.10.99.30 | 10.10.99.1 |
 
+### Infrastructure, Transit & Loopbacks
+
+| Purpose / Link | Subnet / Prefix | Mask | CIDR | Example / Assigned IPs | Notes |
+| :--- | :--- | :--- | :---: | :--- | :--- |
+| **Dist1-to-Core Transit** | 10.255.0.0 | 255.255.255.252 | /30 | `.1` (L3Sw-Dist1), `.2` (Core-MLS1) | Point-to-point routed link (no SVI/VLAN stretch) |
+| **Dist2-to-Core Transit** | 10.255.0.4 | 255.255.255.252 | /30 | `.5` (L3Sw-Dist2), `.6` (Core-MLS2) | Redundant routed path for OSPF/ECMP |
+| **Core1-to-Edge Transit** | 10.255.0.12 | 255.255.255.252 | /30 | `.13` (Core-MLS1), `.14` (Edge-Router1) | Inner edge transit to primary edge/core-transit router |
+| **Core2-to-Edge Transit** | 10.255.0.16 | 255.255.255.252 | /30 | `.17` (Core-MLS2), `.18` (Edge-Router2) | Redundant inner edge transit to secondary router |
+| **Infrastructure Loopbacks** | 10.255.1.0 | 255.255.255.0 | /24 | `.1`–`.2` Core-MLS, `.3`–`.4` L3Sw-Dist, `.5`–`.6` Edge-Router | `/32` OSPF router IDs and management/SNMP source anchors |
+
+### Summarization, FHRP & WAN Notes
+
+> **Addressing & Design Notes:** Departmental VLANs mirror their VLAN IDs in the third octet (`10.10.x.x`) for readability, which trades off clean OSPF/WAN route summarization across non-contiguous gaps (`10`, `20–24`, `30–31`, `40–43`, `50`, `97–99`). Point-to-point transit links and loopbacks are isolated in `10.255.0.0/16` across the redundant `L3Sw-Dist1/2`, `Core-MLS1/2`, and `Edge-Router1/2` pairs so routing adjacencies never share a broadcast domain with user traffic, while `VLAN 60` (`192.168.0.0/23`) remains segregated for guest/attorney Wi-Fi. Where `.1` gateways are terminated on the distribution/core pair, treat those addresses as VRRP/HSRP virtual IPs (VIPs), and keep `VLAN 50` (`/27`) capacity in mind if you later expand server roles, HA pairs, or multi-NIC directory nodes.
+
 ## 🛠️ Configuration & Implementation
 
 ### 1. Physical Placement
