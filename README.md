@@ -18,11 +18,13 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 ![Logical Topology](docs/Logical_Topology.png)
 
 ### Device Roles
-* **`Edge-Router/2, Edge-Firewall/2`:** Handles WAN handoff to both ISPs, NAT, and outer firewall boundary.
-* **`L3Sw-Core`, `L3Sw-Core2`:** Act as the backbone, facilitating North-South traffic and server connections.
-* **`Sw/2-Basement`, `Sw-Floor1`, `Sw-Floor2`, `Sw/2-Floor3`:** Access switches providing connectivity for workstations, IoT, and WAP.
-* **`CyberObserver`:**
-* **`NOC workstation`:**
+* **`Edge-Firewall1`, `Edge-Firewall2`:** Enforce the outer firewall boundary with stateful inspection.
+* **`Edge-Router1`, `Edge-Router2` (Edge / Core-Transit):** Handle WAN handoff, NAT, routing.
+* **`L3Sw-Dist1`, `L3Sw-Dist2`:** Redundant distribution/backbone switches handling North-South traffic and server connections.
+* **`Sw1-Basement`, `Sw2-Basement`, `Sw-Floor1`, `Sw-Floor2`, `Sw1-Floor3`, `Sw2-Floor3`:** Layer 2 access switches providing connectivity for workstations, VoIP phones, printers, IoT, and wireless access points.
+* **`CyberObserver`:** Centralized monitoring/security appliance collecting SNMP traps, telemetry, and device logs across the network.
+* **`NOC Workstation`:** Dedicated management terminal on the Management VLAN (`VLAN 99`) used for SNMP monitoring, SSH administration, and incident triage.
+
 
 ---
 
