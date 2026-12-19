@@ -52,7 +52,7 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 
 ### Infrastructure, Transit & Loopbacks
 
-| Purpose / Link | Subnet / Prefix | Mask | CIDR | Example / Assigned IPs | Notes |
+| Link | Subnet | Mask | CIDR | Assigned IPs | Notes |
 | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Edge-Firewall1 to Edge-Router1** | 10.255.0.0 | 255.255.255.252 | /30 | `.1` (FW1), `.2` (R1) | Point-to-point routed link |
 | **Edge-Firewall2 to Edge-Router2** | 10.255.0.4 | 255.255.255.252 | /30 | `.5` (FW2), `.6` (R2) | Point-to-point routed link |
