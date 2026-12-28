@@ -86,11 +86,14 @@ command
 
 ## 💭 Thoughts & Considerations
 
-### 1. Office of Emergency Management access switch redundancy
+### 1. Office of Emergency Management access & redundancy
 When designing this section of the topology, I assumed that this office conducts emergency operations and that it needs to be connected to the outside world at all times. 
 The devices in this office are split between two access switches. If one switch goes down, half the phones and computers stay up. \
 I might have used Cisco StackWise in a real-world implementation to simplify management, but Cisco Packet Tracer does not support this feature. \
 (Note: I could have totally done this for every floor, but this is a county courthouse. It doesn't get implemented due to budget constraints LOL.)
+
+### 1.1 Floor 3 access & redundancy
+While finalizing the amount of devices that would be on floor 3, I realized there would be too many to stuff onto one access switch. I figured if I have two switches on this floor, I may as well split devices evenly across them for redundancy.
 
 ### 2. Patch panels and wall mounts
 Another failing of Cisco Packet Tracer is that it does not allow the option for a single port wall mount. \
