@@ -94,7 +94,7 @@ I might have used Cisco StackWise in a real-world implementation to simplify man
 
 ### 2. Patch panels and wall mounts
 Another failing of Cisco Packet Tracer is that it does not allow the option for a single port wall mount. \
-For this project, we will pretend that all of the wall mounts in the Juvenile and Prosecuting Attorney office spaces are single port. I make this decision because these are spaces where only one person will be working with no future expansion, and a patch panel with few empty patches just looks cleaner. 
+For this project, we will pretend that all of the wall mounts in the Juvenile office space, Prosecuting Attorney office space, Judge Secretaries, and Judges' Chambers are all single port wall mounts. I make this decision because these are rooms where only one person will be working with no future expansion, and a patch panel with few empty patches just looks cleaner. 
 
 ### 3. Naming convention
 It might look a little jank in the way that I've named my devices, but here's a small explanation \
