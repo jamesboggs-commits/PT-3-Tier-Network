@@ -23,33 +23,27 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 </details>
 
 <details>
-<summary><b> Edge, Core, and Distribution </b></summary>
+<summary><b> Basement (ISPs, edge, core, distribution, and oem)</b></summary>
 <br>
-<img src="images/core-edge.png" alt="Edge, Firewall, and Distribution Core" width="100%">
-</details>
-
-<details>
-<summary><b> Office of Emergency Management </b></summary>
-<br>
-<img src="images/floor3-physical.png" alt="Floor 3 Physical Layout" width="100%">
+<img src="images/basement.png" alt="Basement" width="100%">
 </details>
 
 <details>
 <summary><b> Floor 1 </b></summary>
 <br>
-<img src="images/floor3-physical.png" alt="Floor 3 Physical Layout" width="100%">
+<img src="images/floor1.png" alt="Floor 1" width="100%">
 </details>
 
 <details>
 <summary><b> Floor 2 </b></summary>
 <br>
-<img src="images/floor3-physical.png" alt="Floor 3 Physical Layout" width="100%">
+<img src="images/floor2.png" alt="Floor 2" width="100%">
 </details>
 
 <details>
 <summary><b> Floor 3 </b></summary>
 <br>
-<img src="images/floor3-physical.png" alt="Floor 3 Physical Layout" width="100%">
+<img src="images/floor3.png" alt="Floor 3" width="100%">
 </details>
 
 ### Device Roles
