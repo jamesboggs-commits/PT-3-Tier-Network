@@ -17,43 +17,37 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 ## 📐 Network Diagrams
 
 <details open>
-<summary><b>1. Logical Topology Overview</b></summary>
+<summary><b> Full Topology Overview</b></summary>
 <br>
 <img src="images/logical-topology.png" alt="Logical Topology Overview" width="100%">
 </details>
 
 <details>
-<summary><b>2. Edge, Core, and Distribution </b></summary>
+<summary><b> Edge, Core, and Distribution </b></summary>
 <br>
 <img src="images/core-edge.png" alt="Edge, Firewall, and Distribution Core" width="100%">
 </details>
 
 <details>
-<summary><b>3. Basement </b></summary>
+<summary><b> Office of Emergency Management </b></summary>
 <br>
 <img src="images/floor3-physical.png" alt="Floor 3 Physical Layout" width="100%">
 </details>
 
 <details>
-<summary><b>4. Office of Emergency Management </b></summary>
+<summary><b> Floor 1 </b></summary>
 <br>
 <img src="images/floor3-physical.png" alt="Floor 3 Physical Layout" width="100%">
 </details>
 
 <details>
-<summary><b>5. Floor 1 </b></summary>
+<summary><b> Floor 2 </b></summary>
 <br>
 <img src="images/floor3-physical.png" alt="Floor 3 Physical Layout" width="100%">
 </details>
 
 <details>
-<summary><b>5. Floor 2 </b></summary>
-<br>
-<img src="images/floor3-physical.png" alt="Floor 3 Physical Layout" width="100%">
-</details>
-
-<details>
-<summary><b>5. Floor 3 </b></summary>
+<summary><b> Floor 3 </b></summary>
 <br>
 <img src="images/floor3-physical.png" alt="Floor 3 Physical Layout" width="100%">
 </details>
