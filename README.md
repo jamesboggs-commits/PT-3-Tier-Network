@@ -12,6 +12,13 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 * **Services:** Centralized DHCP , DNS, RADIUS, Web Server
 * **Security & Control:** Port security, Native VLAN isolation, Passive interfaces, SSH management, SNMP, CDP, MAC address filtering, dynamic ARP inspection.
 
+```ciscolike
+enable password cisco
+line con 0
+password cisco
+login
+service password-encryption
+```
 ---
 
 ## 📐 Network Diagrams
