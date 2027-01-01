@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 This project simulates a secure, three-tier enterprise network for a multi-floor county courthouse using Cisco Packet Tracer. \
-It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADIUS, QoS, EtherChannel, NAT/PAT, DHCP, DNS, SNMP, and network device hardening.
+It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADIUS, QoS, EtherChannel, NAT/PAT, DHCP, DNS, SNMP, and network device hardening. \
 Note: This will likely be my first and last project done in packet tracer.
 
 
