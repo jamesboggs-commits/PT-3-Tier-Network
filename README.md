@@ -108,7 +108,7 @@ service password-encryption
 
 <details>
 <summary><b> Sw-Floor1 </b></summary>
-<br>
+
 ### 1. Naming & Security Implementation
 description
 ```ciscolike
