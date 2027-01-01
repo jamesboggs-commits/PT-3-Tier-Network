@@ -153,6 +153,9 @@ switchport access vlan 60
 int vlan 99
 ip address 10.10.99.1 255.255.255.224
 exit
+int range fa0/1-24, g0/1-2
+no shut
+exit
 ```
 </details>
 
