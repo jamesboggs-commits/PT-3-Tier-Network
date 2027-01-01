@@ -178,6 +178,7 @@ int range fa0/1-24, g0/1-2
 switchport port-security
 switchport port-security maximum 1
 switchport port-security mac-address sticky
+switchport port-security violation restrict
 ```
 </details>
 
