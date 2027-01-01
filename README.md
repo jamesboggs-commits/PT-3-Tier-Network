@@ -12,8 +12,10 @@ It demonstrates hierarchical network architecture, redundancy, HSRP, VLANs, RADI
 * **Services:** Centralized DHCP , DNS, RADIUS, Web Server
 * **Security & Control:** Port security, Native VLAN isolation, Passive interfaces, SSH management, SNMP, CDP, MAC address filtering, dynamic ARP inspection.
 
+### Network device passwords
+The configuration below is used for every switch, router, firewall, and WAP in this demonstration.
 ```ciscolike
-enable password cisco
+enable secret cisco
 line con 0
 password cisco
 login
