@@ -109,6 +109,7 @@ Password "cisco" is used for every switch, router, firewall, and WAP in this dem
 ### 1. Naming & Security Implementation
 ```ciscolike
 hostname Sw-Floor1
+banner login # Warning! Authorized personnel only!" #
 service password-encryption
 enable secret cisco
 line con 0
@@ -169,6 +170,14 @@ switchport mode trunk
 switchport trunk native vlan 999
 switchport trunk allowed vlan 20,21,22,23,24,60,98,99,999
 switchport nonegotiate
+```
+### 4. Configure Port Security
+By default, every switchport is in dynamic mode. If a switchport is in dynamic mode, the first command throws an error. This means we do these commands after we've set every port to either access or trunk mode.
+```ciscolike
+int range fa0/1-24, g0/1-2
+switchport port-security
+switchport port-security maximum 1
+switchport port-security mac-address sticky
 ```
 </details>
 
