@@ -109,7 +109,7 @@ service password-encryption
 <details>
 <summary><b> Sw-Floor1 </b></summary>
 
-# 1. Naming & Security Implementation
+### 1. Naming & Security Implementation
 description
 ```ciscolike
 hostname Sw-Floor1
@@ -120,7 +120,7 @@ password cisco
 login
 exit
 ```
-# 2. 
+### 2. 
 ```ciscolike
 command
 command
