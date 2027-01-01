@@ -110,13 +110,17 @@ service password-encryption
 
 <details>
 <summary><h3>Sw-Floor1 </h3></summary>
-
+<br>
+  
 ### 1. Naming & Security Implementation
 ```ciscolike
 hostname Sw-Floor1
 service password-encryption
 enable secret cisco
 line con 0
+password cisco
+login
+line vty 0 15
 password cisco
 login
 exit
@@ -163,7 +167,7 @@ int range fa0/1-24, g0/1-2
 no shut
 exit
 ```
-### 2. Configure Trunking
+### 3. Configure Trunking
 ```ciscolike
 int range g0/1-2
 switchport trunk encapsulation dot1q
