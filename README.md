@@ -106,19 +106,28 @@ service password-encryption
 
 ## 🛠️ Configuration & Implementation
 
-### 1. Physical Placement
+<details>
+<summary><b> Sw-Floor1 </b></summary>
+<br>
+### 1. Naming & Security Implementation
 description
 ```ciscolike
-command
-command
-command
+hostname Sw-Floor1
+service password-encryption
+enable password cisco
+line con 0
+password cisco
+login
+exit
 ```
-### 2. Naming & Security Implementation
+### 2. 
 ```ciscolike
 command
 command
 command
 ```
+</details>
+
 
 ## 💭 Thoughts & Considerations
 
