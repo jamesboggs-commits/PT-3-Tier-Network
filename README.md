@@ -119,10 +119,17 @@ line vty 0 15
 password cisco
 login
 exit
+
 spanning-tree portfast bpduguard default
 int range fa0/1-24, g0/1-2
 spanning-tree portfast
 exit
+
+username cisco privilege 15 secret cisco
+crypto key generate rsa label SSH-KEY
+2048
+
+
 ```
 ### 2. Create VLANs and Assign Ports
 ```ciscolike
@@ -144,6 +151,7 @@ vlan 98
 name Voice
 vlan 99
 name Management
+
 int range fa0/1-2, fa0/4-8, fa0/10-14, fa0/16-18, fa0/19, fa0/21
 switchport voice vlan 98
 int range fa0/1-2, fa0/4-6
@@ -155,12 +163,15 @@ int range fa0/3, fa0/9, fa0/15
 switchport access vlan 97
 int range fa0/23-24
 switchport access vlan 60
+
 int vlan 99
 ip address 10.10.99.1 255.255.255.224
 exit
+
 int range fa0/1-24, g0/1-2
 no shut
 exit
+
 ```
 ### 3. Configure Trunking
 ```ciscolike
@@ -172,7 +183,7 @@ switchport trunk allowed vlan 20,21,22,23,24,60,98,99,999
 switchport nonegotiate
 ```
 ### 4. Configure Port Security
-By default, every switchport is in dynamic mode. If a switchport is in dynamic mode, the first command throws an error. This means we do these commands after we've set every port to either access or trunk mode.
+Note: By default, every switchport is in dynamic mode. If a switchport is in dynamic mode, the first command throws an error. This means we do these commands after we've set every port to either access or trunk mode.
 ```ciscolike
 int range fa0/1-24, g0/1-2
 switchport port-security
