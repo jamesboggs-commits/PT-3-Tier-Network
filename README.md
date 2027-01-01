@@ -118,6 +118,10 @@ line con 0
 password cisco
 login
 exit
+spanning-tree portfast bpduguard default
+int range fa0/1-24, g0/1-2
+spanning-tree portfast
+exit
 ```
 ### 2. Create VLANs and Assign Ports
 ```ciscolike
@@ -156,6 +160,15 @@ exit
 int range fa0/1-24, g0/1-2
 no shut
 exit
+```
+### 2. Configure Trunking
+```ciscolike
+int range g0/1-2
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk native vlan 999
+switchport trunk allowed vlan 20,21,22,23,24,60,98,99,999
+switchport nonegotiate
 ```
 </details>
 
