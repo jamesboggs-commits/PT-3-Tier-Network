@@ -119,11 +119,29 @@ password cisco
 login
 exit
 ```
-### 2. 
+### 2. Create VLANs and Assign Ports
 ```ciscolike
-command
-command
-command
+vlan 20
+name Assessor
+vlan 21
+name Collector
+vlan 22
+name Coroner
+vlan 23
+name County Clerk
+vlan 24
+name Janitorial
+vlan 60
+name GuestWiFi
+vlan 97
+name Printers
+vlan 98
+name Voice
+int fa0/1-2, fa0/4-8, fa0/10-14, fa0/16-18, fa0/19, fa0/21, fa0/23-24
+switchport access vlan 20
+switchport voice vlan 98
+int fa0/3, fa0/9, fa0/15
+switchport access vlan 97
 ```
 </details>
 
