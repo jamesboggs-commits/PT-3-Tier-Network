@@ -228,5 +228,33 @@ I wanted to have an IoT VLAN specifically for things like cameras, keycards, sma
 ### 5. Criminal Justice Information Systems (CJIS) Compliance Note
 This Packet Tracer lab models logical network segmentation (VLANs, Layer 3 routing, ACLs, port security, basic SSH/management controls, and syslog/SNMP paths) for the third-floor court environment, but it does not constitute CJIS compliance. Real-world CJIS security requires validated cryptography (such as FIPS 140-3 / AES-256), MFA and identity governance, centralized audit logging and retention, endpoint protections, physical/media security, and formal CJIS Systems Agency (CSA) authorization and auditing.
 
+### 6. SSH configuration
+When I started this project, I had no idea how nitty gritty ssh configuration can get. Most of this information is brand new to me. I will be doing some troubleshooting to figure out which commands of this sample production ssh configuration actually work in my version of packet tracer.
+```ciscolike
+ip domain name courthouse.local
+crypto key generate rsa general-keys label SSH-KEY modulus 4096
+
+ip ssh version 2
+ip ssh rsa keypair-name SSH-KEY
+ip ssh dh min size 4096
+ip ssh time-out 60
+ip ssh authentication-retries 3
+ip ssh source-interface Loopback0
+ip ssh logging events
+
+ip ssh server algorithm encryption aes256-ctr
+ip ssh server algorithm mac hmac-sha2-512 hmac-sha2-256
+ip ssh server algorithm kex diffie-hellman-group16-sha512
+ip ssh server algorithm hostkey rsa-sha2-512 rsa-sha2-256
+ip ssh server algorithm publickey rsa-sha2-512 rsa-sha2-256
+
+line vty 0 15
+ transport input ssh
+ transport output none
+ exec-timeout 5 0
+ exit
+```
+
 ### 6. Court TV limitation
+Packet Tracer TV's have only coaxial connections, so regular PC's are being used as a stand-in.
 Packet Tracer's built-in TV only supports a coaxial connection, so Ethernet PCs are used as stand-ins for modern AV-over-IP endpoints (which in a real courthouse would also have IGMP snooping enabled on the switch for multicast video).
