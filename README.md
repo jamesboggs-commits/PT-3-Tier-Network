@@ -113,7 +113,7 @@ service password-encryption
 ```ciscolike
 hostname Sw-Floor1
 service password-encryption
-enable password cisco
+enable secret cisco
 line con 0
 password cisco
 login
