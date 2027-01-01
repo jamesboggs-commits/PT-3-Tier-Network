@@ -137,11 +137,17 @@ vlan 97
 name Printers
 vlan 98
 name Voice
-int fa0/1-2, fa0/4-8, fa0/10-14, fa0/16-18, fa0/19, fa0/21, fa0/23-24
-switchport access vlan 20
+int range fa0/1-2, fa0/4-8, fa0/10-14, fa0/16-18, fa0/19, fa0/21, fa0/23-24
 switchport voice vlan 98
-int fa0/3, fa0/9, fa0/15
+int range fa0/1-2, fa0/4-6
+switchport access vlan 20
+int range fa0/7-8, fa0/10-12
+switchport access vlan 22
+int range fa0/13-14, fa0/16-18
+int range fa0/3, fa0/9, fa0/15
 switchport access vlan 97
+int range fa0/23-24
+switchport access vlan 60
 ```
 </details>
 
