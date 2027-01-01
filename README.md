@@ -107,7 +107,7 @@ service password-encryption
 ## 🛠️ Configuration & Implementation
 
 <details>
-<summary><b> Sw-Floor1 </b></summary>
+## <summary><b> Sw-Floor1 </b></summary>
 
 ### 1. Naming & Security Implementation
 description
