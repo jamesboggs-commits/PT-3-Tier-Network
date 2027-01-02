@@ -229,7 +229,7 @@ I wanted to have an IoT VLAN specifically for things like cameras, keycards, sma
 This Packet Tracer lab models logical network segmentation (VLANs, Layer 3 routing, ACLs, port security, basic SSH/management controls, and syslog/SNMP paths) for the third-floor court environment, but it does not constitute CJIS compliance. Real-world CJIS security requires validated cryptography (such as FIPS 140-3 / AES-256), MFA and identity governance, centralized audit logging and retention, endpoint protections, physical/media security, and formal CJIS Systems Agency (CSA) authorization and auditing.
 
 ### 6. SSH configuration
-When I started this project, I had no idea how nitty gritty ssh configuration can get. Most of this information is brand new to me. I will be doing some troubleshooting to figure out which commands of this sample production ssh configuration actually work in my version of packet tracer.
+When I started this project, I had no idea how complex ssh configuration can get. Most of this information is brand new to me. I will be doing some troubleshooting to figure out which commands of this sample production ssh configuration actually work in my version of packet tracer.
 ```ciscolike
 ip domain name courthouse.local
 crypto key generate rsa general-keys label SSH-KEY modulus 4096
